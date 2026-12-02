@@ -1,0 +1,18 @@
+{
+ "id": "premarket-watchlist-2026-12-02-1130",
+ "type": "premarket",
+ "date": "2026-12-02-1130",
+ "title": "Options Lab \u2014 Pre-market Gap Screen \u00b7 2026-12-02-1130",
+ "blurb": "8 gap candidates, 6 with gap-and-go bias",
+ "stats": {
+  "candidates": 8,
+  "gap_and_go": 6,
+  "qualified": 8,
+  "rejected": 93,
+  "incomplete_data": 0,
+  "errors": 0,
+  "screened": 101
+ },
+ "source": "watchlist",
+ "source_detail": "101 names"
+}
