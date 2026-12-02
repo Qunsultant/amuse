@@ -1,0 +1,24 @@
+{
+ "id": "daily-watchlist-2026-12-02-1224",
+ "type": "daily",
+ "date": "2026-12-02-1224",
+ "title": "Options Lab \u2014 Daily Screen \u00b7 2026-12-02-1224",
+ "blurb": "TXN 31.0 leads; 20 bull puts, 13 condors, 13 asym condors; Decision: NO TRADE: no candidate cleared the decision gates; Portfolio risk not supplied",
+ "stats": {
+  "stocks": 26,
+  "stock_qualified": 26,
+  "stock_rejected": 73,
+  "stock_incomplete_data": 2,
+  "stock_errors": 0,
+  "bull_puts": 20,
+  "iron_condors": 13,
+  "asym_condors": 13,
+  "pmcc_pairs": 36,
+  "decision_candidates": 57,
+  "recommendation": "NO TRADE",
+  "Kelly": "UNSIZED",
+  "portfolio_risk": "not supplied"
+ },
+ "source": "watchlist",
+ "source_detail": "101 names"
+}
