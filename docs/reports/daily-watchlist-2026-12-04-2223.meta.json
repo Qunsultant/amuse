@@ -1,0 +1,24 @@
+{
+ "id": "daily-watchlist-2026-12-04-2223",
+ "type": "daily",
+ "date": "2026-12-04-2223",
+ "title": "Options Lab \u2014 Daily Screen \u00b7 2026-12-04-2223",
+ "blurb": "MNST 30.9 leads; 15 bull puts, 11 condors, 11 asym condors; Decision: NO TRADE: no candidate cleared the decision gates; Portfolio risk not supplied",
+ "stats": {
+  "stocks": 19,
+  "stock_qualified": 19,
+  "stock_rejected": 80,
+  "stock_incomplete_data": 2,
+  "stock_errors": 0,
+  "bull_puts": 15,
+  "iron_condors": 11,
+  "asym_condors": 11,
+  "pmcc_pairs": 33,
+  "decision_candidates": 30,
+  "recommendation": "NO TRADE",
+  "Kelly": "UNSIZED",
+  "portfolio_risk": "not supplied"
+ },
+ "source": "watchlist",
+ "source_detail": "101 names"
+}
