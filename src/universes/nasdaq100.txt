@@ -1,6 +1,6 @@
 # nasdaq100 constituents
 # source: Wikipedia List of NASDAQ-100 companies
-# as-of: 2026-11-01
+# as-of: 2026-12-06
 # count: 101
 ADBE
 AMD

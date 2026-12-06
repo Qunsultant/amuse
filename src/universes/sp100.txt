@@ -1,6 +1,6 @@
 # sp100 constituents
 # source: Wikipedia S&P 100
-# as-of: 2026-11-01
+# as-of: 2026-12-06
 # count: 101
 AAPL
 ABBV
