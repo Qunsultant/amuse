@@ -1,0 +1,24 @@
+{
+ "id": "daily-watchlist-2026-12-09-0055",
+ "type": "daily",
+ "date": "2026-12-09-0055",
+ "title": "Options Lab \u2014 Daily Screen \u00b7 2026-12-09-0055",
+ "blurb": "TRI 30.0 leads; 16 bull puts, 12 condors, 12 asym condors; Decision: NO TRADE: no candidate cleared the decision gates; Portfolio risk not supplied",
+ "stats": {
+  "stocks": 16,
+  "stock_qualified": 16,
+  "stock_rejected": 83,
+  "stock_incomplete_data": 2,
+  "stock_errors": 0,
+  "bull_puts": 16,
+  "iron_condors": 12,
+  "asym_condors": 12,
+  "pmcc_pairs": 35,
+  "decision_candidates": 32,
+  "recommendation": "NO TRADE",
+  "Kelly": "UNSIZED",
+  "portfolio_risk": "not supplied"
+ },
+ "source": "watchlist",
+ "source_detail": "101 names"
+}
