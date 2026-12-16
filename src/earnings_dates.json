@@ -35,6 +35,9 @@
   "ACNB": {
     "earnings": "2027-01-28"
   },
+  "ACRE": {
+    "earnings": "2027-02-09"
+  },
   "ACT": {
     "earnings": "2027-02-02"
   },
@@ -59,14 +62,26 @@
   "AGYS": {
     "earnings": "2027-01-25"
   },
+  "AIG": {
+    "earnings": "2027-02-09"
+  },
   "AIOT": {
     "earnings": "2027-02-08"
   },
   "AIR": {
     "earnings": "2027-01-05"
   },
+  "AIZ": {
+    "earnings": "2027-02-09"
+  },
   "AJG": {
     "earnings": "2027-02-04"
+  },
+  "AKR": {
+    "earnings": "2027-02-09"
+  },
+  "ALAB": {
+    "earnings": "2027-02-09"
   },
   "ALCO": {
     "earnings": "2027-02-03"
@@ -115,6 +130,9 @@
   },
   "AMZN": {
     "earnings": "2027-02-04"
+  },
+  "ANGI": {
+    "earnings": "2027-02-09"
   },
   "ANGO": {
     "earnings": "2027-01-05"
@@ -213,7 +231,7 @@
     "earnings": "2026-12-17"
   },
   "AVXL": {
-    "earnings": "2026-12-15"
+    "earnings": "2026-12-22"
   },
   "AVY": {
     "earnings": "2027-02-03"
@@ -311,11 +329,17 @@
   "BKU": {
     "earnings": "2027-01-20"
   },
+  "BL": {
+    "earnings": "2027-02-09"
+  },
   "BLBD": {
     "earnings": "2027-02-03"
   },
   "BLK": {
     "earnings": "2027-01-21"
+  },
+  "BLKB": {
+    "earnings": "2027-02-09"
   },
   "BMI": {
     "earnings": "2027-01-27"
@@ -593,6 +617,9 @@
   "CNXN": {
     "earnings": "2027-02-03"
   },
+  "COAG": {
+    "earnings": "2027-02-09"
+  },
   "COF": {
     "earnings": "2027-01-28"
   },
@@ -656,6 +683,9 @@
   "CTBI": {
     "earnings": "2027-01-20"
   },
+  "CTS": {
+    "earnings": "2027-02-09"
+  },
   "CTSH": {
     "earnings": "2027-02-03"
   },
@@ -676,6 +706,9 @@
   },
   "CVLT": {
     "earnings": "2027-01-26"
+  },
+  "CVS": {
+    "earnings": "2027-02-09"
   },
   "CVSA": {
     "earnings": "2027-01-27"
@@ -704,11 +737,23 @@
   "DCOM": {
     "earnings": "2027-01-20"
   },
+  "DD": {
+    "earnings": "2027-02-09"
+  },
+  "DDOG": {
+    "earnings": "2027-02-09"
+  },
   "DECK": {
     "earnings": "2027-02-04"
   },
+  "DEI": {
+    "earnings": "2027-02-09"
+  },
   "DGII": {
     "earnings": "2027-02-03"
+  },
+  "DGX": {
+    "earnings": "2027-02-09"
   },
   "DHI": {
     "earnings": "2027-01-19"
@@ -718,6 +763,9 @@
   },
   "DHT": {
     "earnings": "2027-02-03"
+  },
+  "DIOD": {
+    "earnings": "2027-02-09"
   },
   "DIS": {
     "earnings": "2027-02-01"
@@ -747,7 +795,10 @@
     "earnings": "2026-12-22"
   },
   "DRVN": {
-    "earnings": "2026-12-15"
+    "earnings": "2026-12-22"
+  },
+  "DUK": {
+    "earnings": "2027-02-09"
   },
   "DVA": {
     "earnings": "2027-02-01"
@@ -772,6 +823,9 @@
   },
   "ECBK": {
     "earnings": "2027-02-04"
+  },
+  "ECL": {
+    "earnings": "2027-02-09"
   },
   "EFOR": {
     "earnings": "2027-02-03"
@@ -799,6 +853,9 @@
   },
   "EL": {
     "earnings": "2027-02-04"
+  },
+  "ELMD": {
+    "earnings": "2027-02-09"
   },
   "ELMT": {
     "earnings": "2027-02-08"
@@ -833,6 +890,9 @@
   "EPC": {
     "earnings": "2027-02-08"
   },
+  "EPM": {
+    "earnings": "2027-02-09"
+  },
   "EQBK": {
     "earnings": "2027-01-20"
   },
@@ -841,6 +901,9 @@
   },
   "ESOA": {
     "earnings": "2027-02-08"
+  },
+  "ESP": {
+    "earnings": "2027-02-09"
   },
   "ESQ": {
     "earnings": "2027-01-28"
@@ -860,11 +923,17 @@
   "EVMN": {
     "earnings": "2026-12-10"
   },
+  "EW": {
+    "earnings": "2027-02-09"
+  },
   "EXPO": {
     "earnings": "2027-02-04"
   },
   "EXTR": {
     "earnings": "2027-01-27"
+  },
+  "F": {
+    "earnings": "2027-02-09"
   },
   "FAST": {
     "earnings": "2027-01-19"
@@ -938,6 +1007,9 @@
   "FISI": {
     "earnings": "2027-02-04"
   },
+  "FISV": {
+    "earnings": "2027-02-09"
+  },
   "FITB": {
     "earnings": "2027-01-19"
   },
@@ -995,6 +1067,9 @@
   "FRME": {
     "earnings": "2027-01-25"
   },
+  "FRSH": {
+    "earnings": "2027-02-09"
+  },
   "FRST": {
     "earnings": "2027-02-04"
   },
@@ -1046,6 +1121,9 @@
   "GCBC": {
     "earnings": "2027-01-20"
   },
+  "GCMG": {
+    "earnings": "2027-02-09"
+  },
   "GD": {
     "earnings": "2027-01-27"
   },
@@ -1069,6 +1147,9 @@
   },
   "GHM": {
     "earnings": "2027-02-05"
+  },
+  "GILD": {
+    "earnings": "2027-02-09"
   },
   "GIS": {
     "earnings": "2026-12-17"
@@ -1128,10 +1209,13 @@
     "earnings": "2027-01-26"
   },
   "HAL": {
-    "earnings": "2027-01-20"
+    "earnings": "2027-01-26"
   },
   "HAPN": {
     "earnings": "2027-01-27"
+  },
+  "HAS": {
+    "earnings": "2027-02-09"
   },
   "HBAN": {
     "earnings": "2027-01-28"
@@ -1163,14 +1247,23 @@
   "HII": {
     "earnings": "2027-02-04"
   },
+  "HIW": {
+    "earnings": "2027-02-09"
+  },
   "HMH": {
     "earnings": "2027-02-03"
   },
   "HMN": {
     "earnings": "2027-02-02"
   },
+  "HNGE": {
+    "earnings": "2027-02-09"
+  },
   "HNVR": {
     "earnings": "2027-02-04"
+  },
+  "HOG": {
+    "earnings": "2027-02-09"
   },
   "HOMB": {
     "earnings": "2027-01-13"
@@ -1181,11 +1274,17 @@
   "HONA": {
     "earnings": "2027-01-27"
   },
+  "HOOD": {
+    "earnings": "2027-02-09"
+  },
   "HOPE": {
     "earnings": "2027-01-26"
   },
   "HP": {
     "earnings": "2027-02-03"
+  },
+  "HSHP": {
+    "earnings": "2027-02-09"
   },
   "HSY": {
     "earnings": "2027-02-04"
@@ -1268,6 +1367,9 @@
   "INBK": {
     "earnings": "2027-02-04"
   },
+  "INCY": {
+    "earnings": "2027-02-09"
+  },
   "INDB": {
     "earnings": "2027-01-28"
   },
@@ -1281,10 +1383,13 @@
     "earnings": "2027-01-28"
   },
   "IP": {
-    "earnings": "2027-02-04"
+    "earnings": "2027-02-02"
   },
   "IQV": {
     "earnings": "2027-02-04"
+  },
+  "IRMD": {
+    "earnings": "2027-02-09"
   },
   "ISBA": {
     "earnings": "2027-02-04"
@@ -1298,11 +1403,17 @@
   "IT": {
     "earnings": "2027-02-02"
   },
+  "ITG": {
+    "earnings": "2027-02-09"
+  },
   "ITW": {
     "earnings": "2027-02-02"
   },
   "IVR": {
     "earnings": "2027-02-04"
+  },
+  "IVT": {
+    "earnings": "2027-02-09"
   },
   "IVZ": {
     "earnings": "2027-01-26"
@@ -1391,6 +1502,9 @@
   "KN": {
     "earnings": "2027-02-04"
   },
+  "KO": {
+    "earnings": "2027-02-09"
+  },
   "KREF": {
     "earnings": "2027-02-02"
   },
@@ -1419,10 +1533,13 @@
     "earnings": "2027-02-04"
   },
   "LEE": {
-    "earnings": "2026-12-10"
+    "earnings": "2027-02-09"
   },
   "LEN": {
     "earnings": "2026-12-16"
+  },
+  "LEU": {
+    "earnings": "2027-02-09"
   },
   "LHX": {
     "earnings": "2027-02-04"
@@ -1487,6 +1604,9 @@
   "LVS": {
     "earnings": "2027-01-27"
   },
+  "LVWR": {
+    "earnings": "2027-02-09"
+  },
   "LYB": {
     "earnings": "2027-01-29"
   },
@@ -1505,8 +1625,17 @@
   "MAN": {
     "earnings": "2027-02-04"
   },
+  "MAR": {
+    "earnings": "2027-02-09"
+  },
+  "MAS": {
+    "earnings": "2027-02-09"
+  },
   "MATW": {
     "earnings": "2027-02-02"
+  },
+  "MBC": {
+    "earnings": "2027-02-09"
   },
   "MBIN": {
     "earnings": "2027-01-27"
@@ -1562,6 +1691,9 @@
   "MHO": {
     "earnings": "2027-01-27"
   },
+  "MIR": {
+    "earnings": "2027-02-09"
+  },
   "MITK": {
     "earnings": "2027-02-04"
   },
@@ -1585,6 +1717,9 @@
   },
   "MNSB": {
     "earnings": "2027-01-25"
+  },
+  "MNTN": {
+    "earnings": "2027-02-09"
   },
   "MO": {
     "earnings": "2027-02-04"
@@ -1709,6 +1844,9 @@
   "NEOG": {
     "earnings": "2027-01-14"
   },
+  "NET": {
+    "earnings": "2027-02-09"
+  },
   "NEWT": {
     "earnings": "2027-02-04"
   },
@@ -1736,6 +1874,9 @@
   "NKSH": {
     "earnings": "2027-01-28"
   },
+  "NMIH": {
+    "earnings": "2027-02-09"
+  },
   "NOC": {
     "earnings": "2027-01-26"
   },
@@ -1760,6 +1901,9 @@
   "NSIT": {
     "earnings": "2027-02-04"
   },
+  "NSP": {
+    "earnings": "2027-02-09"
+  },
   "NSSC": {
     "earnings": "2027-02-01"
   },
@@ -1774,6 +1918,9 @@
   },
   "NTRS": {
     "earnings": "2027-01-28"
+  },
+  "NTST": {
+    "earnings": "2027-02-09"
   },
   "NUE": {
     "earnings": "2027-01-25"
@@ -1829,6 +1976,9 @@
   "OFG": {
     "earnings": "2027-01-28"
   },
+  "OI": {
+    "earnings": "2027-02-09"
+  },
   "OMCL": {
     "earnings": "2027-02-04"
   },
@@ -1858,6 +2008,9 @@
   },
   "OSBC": {
     "earnings": "2027-01-20"
+  },
+  "OSCR": {
+    "earnings": "2027-02-09"
   },
   "OSIS": {
     "earnings": "2027-02-04"
@@ -2090,6 +2243,9 @@
   "RDDT": {
     "earnings": "2027-02-04"
   },
+  "REA": {
+    "earnings": "2027-02-09"
+  },
   "REG": {
     "earnings": "2027-02-04"
   },
@@ -2153,11 +2309,17 @@
   "ROP": {
     "earnings": "2027-01-26"
   },
+  "RPD": {
+    "earnings": "2027-02-09"
+  },
   "RR": {
     "earnings": "2027-01-19"
   },
   "RRBI": {
     "earnings": "2027-01-29"
+  },
+  "RRR": {
+    "earnings": "2027-02-09"
   },
   "RSVR": {
     "earnings": "2027-02-03"
@@ -2273,6 +2435,9 @@
   "SPG": {
     "earnings": "2027-02-01"
   },
+  "SPGI": {
+    "earnings": "2027-02-09"
+  },
   "SPTX": {
     "earnings": "2027-02-01"
   },
@@ -2312,6 +2477,9 @@
   "STZ": {
     "earnings": "2027-01-06"
   },
+  "SUJA": {
+    "earnings": "2027-02-09"
+  },
   "SWK": {
     "earnings": "2027-02-03"
   },
@@ -2350,6 +2518,9 @@
   },
   "TCBX": {
     "earnings": "2027-01-20"
+  },
+  "TDC": {
+    "earnings": "2027-02-09"
   },
   "TDG": {
     "earnings": "2027-02-02"
@@ -2395,6 +2566,9 @@
   },
   "TRI": {
     "earnings": "2027-02-04"
+  },
+  "TRMB": {
+    "earnings": "2027-02-09"
   },
   "TRMK": {
     "earnings": "2027-01-26"
@@ -2471,6 +2645,9 @@
   "UEC": {
     "earnings": "2026-12-10"
   },
+  "UFCS": {
+    "earnings": "2027-02-09"
+  },
   "UMBF": {
     "earnings": "2027-01-26"
   },
@@ -2488,6 +2665,9 @@
   },
   "UPS": {
     "earnings": "2027-01-26"
+  },
+  "UPST": {
+    "earnings": "2027-02-09"
   },
   "UPWK": {
     "earnings": "2027-02-08"
@@ -2549,6 +2729,9 @@
   "VMRK": {
     "earnings": "2027-02-04"
   },
+  "VREX": {
+    "earnings": "2027-02-09"
+  },
   "VRNS": {
     "earnings": "2027-02-02"
   },
@@ -2564,8 +2747,14 @@
   "VSH": {
     "earnings": "2027-02-03"
   },
+  "VSTS": {
+    "earnings": "2027-02-09"
+  },
   "VTR": {
     "earnings": "2027-02-04"
+  },
+  "VYLR": {
+    "earnings": "2027-02-03"
   },
   "VZ": {
     "earnings": "2027-01-29"
@@ -2591,6 +2780,9 @@
   "WEC": {
     "earnings": "2027-02-04"
   },
+  "WELL": {
+    "earnings": "2027-02-09"
+  },
   "WERN": {
     "earnings": "2027-02-04"
   },
@@ -2602,6 +2794,9 @@
   },
   "WM": {
     "earnings": "2027-01-27"
+  },
+  "WMB": {
+    "earnings": "2027-02-09"
   },
   "WNC": {
     "earnings": "2027-02-03"
@@ -2654,11 +2849,17 @@
   "XRX": {
     "earnings": "2027-02-04"
   },
+  "XYL": {
+    "earnings": "2027-02-09"
+  },
   "YUM": {
     "earnings": "2027-02-03"
   },
+  "ZBH": {
+    "earnings": "2027-02-09"
+  },
   "ZENA": {
-    "earnings": "2026-12-15"
+    "earnings": "2026-12-22"
   },
   "ZWS": {
     "earnings": "2027-02-02"
