@@ -1,0 +1,24 @@
+{
+ "id": "daily-watchlist-2026-12-21-2218",
+ "type": "daily",
+ "date": "2026-12-21-2218",
+ "title": "Options Lab \u2014 Daily Screen \u00b7 2026-12-21-2218",
+ "blurb": "TSLA 32.6 leads; 16 bull puts, 4 condors, 4 asym condors; Decision: NO TRADE: no candidate cleared the decision gates; Portfolio risk not supplied",
+ "stats": {
+  "stocks": 12,
+  "stock_qualified": 12,
+  "stock_rejected": 87,
+  "stock_incomplete_data": 2,
+  "stock_errors": 0,
+  "bull_puts": 16,
+  "iron_condors": 4,
+  "asym_condors": 4,
+  "pmcc_pairs": 36,
+  "decision_candidates": 27,
+  "recommendation": "NO TRADE",
+  "Kelly": "UNSIZED",
+  "portfolio_risk": "not supplied"
+ },
+ "source": "watchlist",
+ "source_detail": "101 names"
+}
