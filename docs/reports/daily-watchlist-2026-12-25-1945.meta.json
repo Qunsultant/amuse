@@ -1,0 +1,24 @@
+{
+ "id": "daily-watchlist-2026-12-25-1945",
+ "type": "daily",
+ "date": "2026-12-25-1945",
+ "title": "Options Lab \u2014 Daily Screen \u00b7 2026-12-25-1945",
+ "blurb": "XEL 32.9 leads; 17 bull puts, 8 condors, 8 asym condors; Decision: NO TRADE: no candidate cleared the decision gates; Portfolio risk not supplied",
+ "stats": {
+  "stocks": 19,
+  "stock_qualified": 19,
+  "stock_rejected": 79,
+  "stock_incomplete_data": 3,
+  "stock_errors": 0,
+  "bull_puts": 17,
+  "iron_condors": 8,
+  "asym_condors": 8,
+  "pmcc_pairs": 24,
+  "decision_candidates": 44,
+  "recommendation": "NO TRADE",
+  "Kelly": "UNSIZED",
+  "portfolio_risk": "not supplied"
+ },
+ "source": "watchlist",
+ "source_detail": "101 names"
+}
