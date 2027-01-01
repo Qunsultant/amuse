@@ -1,0 +1,24 @@
+{
+ "id": "daily-watchlist-2027-01-01-2144",
+ "type": "daily",
+ "date": "2027-01-01-2144",
+ "title": "Options Lab \u2014 Daily Screen \u00b7 2027-01-01-2144",
+ "blurb": "DXCM 31.9 leads; 6 bull puts, 4 condors, 3 asym condors; Decision: NO TRADE: no candidate cleared the decision gates; Portfolio risk not supplied",
+ "stats": {
+  "stocks": 11,
+  "stock_qualified": 11,
+  "stock_rejected": 88,
+  "stock_incomplete_data": 2,
+  "stock_errors": 0,
+  "bull_puts": 6,
+  "iron_condors": 4,
+  "asym_condors": 3,
+  "pmcc_pairs": 37,
+  "decision_candidates": 31,
+  "recommendation": "NO TRADE",
+  "Kelly": "UNSIZED",
+  "portfolio_risk": "not supplied"
+ },
+ "source": "watchlist",
+ "source_detail": "101 names"
+}
